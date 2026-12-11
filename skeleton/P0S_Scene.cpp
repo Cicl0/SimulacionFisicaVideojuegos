@@ -14,7 +14,7 @@ void P0S_Scene::init() {
 	gravityForceGenerator = forceRegistry->create<GravityForceGenerator>(GRAVITY * 8);
 	fgList.push_back(gravityForceGenerator);
 
-	windForceGenerator = forceRegistry->create<WindForceGenerator>(Vector3(0.0f, 0.0f, 700.0f), Vector3(0.0f, 0.0f, 0.0f), 20000.0f, 60.0f);
+	windForceGenerator = forceRegistry->create<WindForceGenerator>(Vector3(0.0f, 0.0f, 700.0f), Vector3(0.0f, 0.0f, 0.0f), 20000.0f, 30.0f);
 	fgList.push_back(windForceGenerator);
 
 	whirlwindForceGenerator = forceRegistry->create<WhirlwindForceGenerator>(Vector3(180.0f, 0.0f, 0.0f), 30.0f, 5.0f, 150.0f, 300.0f, 100.0, 0.1);
@@ -134,6 +134,15 @@ void P0S_Scene::cleanup() {
 	for (auto bullet : bullets) {
 		delete bullet;
 	}
+
+	for (auto* fg : fgList) {
+		delete fg;
+	}
+
+	delete manguera;
+	delete bomba;
+	delete viento;
+	delete torbellino;
 }
 
 void P0S_Scene::keyPress(unsigned char key, const physx::PxTransform& cameraTransform) {

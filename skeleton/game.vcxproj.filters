@@ -55,6 +55,8 @@
       <Filter>ImGui</Filter>
     </ClCompile>
     <ClCompile Include="ParticleSystem.cpp" />
+    <ClCompile Include="SpringForceGenerator.cpp" />
+    <ClCompile Include="P1S_Scene.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="core.hpp" />
@@ -115,6 +117,8 @@
       <Filter>ImGui</Filter>
     </ClInclude>
     <ClInclude Include="ParticleSystem.h" />
+    <ClInclude Include="SpringForceGenerator.h" />
+    <ClInclude Include="P1S_Scene.h" />
   </ItemGroup>
   <ItemGroup>
     <Filter Include="Render">

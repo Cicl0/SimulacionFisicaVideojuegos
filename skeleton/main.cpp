@@ -23,6 +23,7 @@
 #include "SceneManager.h"
 #include "EmptyScene.h"
 #include "P0S_Scene.h"
+#include "P1S_Scene.h"
 
 #include "Bullet.h"
 
@@ -103,6 +104,7 @@ void initPhysics(bool interactive)
 	// Registrar las prácticas/escenas del curso
 	SceneManager::instance().registerScene<EmptyScene>("EscenaVacia");
 	SceneManager::instance().registerScene<P0S_Scene>("Escena0");
+	SceneManager::instance().registerScene<P1S_Scene>("Escena1");
 	
 	// Cargar la escena inicial
 	SceneManager::instance().changeScene("EscenaVacia");
